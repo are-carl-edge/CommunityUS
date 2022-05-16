@@ -137,22 +137,148 @@ the same thing. Their stares are unamused. Jack feels helpless to help them. Jac
 typing a message to Chaz in live chat. As soon as he finishes writing, the screen shows 
 that message had been received. The voice says "Thank you for your feedback. We'll take it 
 into consideration. You can look forward to a warmer welcome when we return to 
-New Copenhagen." Before Jack can say anything else, the Chaz says, "And that concludes our presentation." Dr. Silvani leans over to Jack and Sophie and says, "I believe our first order of business will be finding those Spandrels that haven't hit yet. And we need to start acting fast. There are already reports that they've grown exponentially, but no one knows for sure why or how this is happening. They have been changing in frequency and speed, so far, but every time I turn around there's another storm headed towards us. Our job now is to survive until the end and hopefully survive long enough to let others figure out what they're doing." She says it quietly and makes eye contact with each person in the room. After everyone nods their head back, she continues on. "We'll also have to find a way to protect ourselves from these storms, because we don't know if the technology I showed you is even possible to use." One by one they turn to leave. All of them, except for Jules and Maya, look at Jack. It is clear they have all heard the Chaz say that the S. O. G. was not responsible for any of these reports. Now, they are worried about something other than a meteor or giant dust cloud.
-Jack walks down to street level and looks around for Sophie. He finds her somewhere down the block. As soon as he sees her, he runs down the street and tries to scoop her up. Instead, she grabs hold of his hand, pulling him back. "You'll never get me," she says. Jack pulls away. She reaches inside, takes out a keychain that reads: WELCOME TO THE FRONT LINE. Her eyes are very wide as they lock onto the side of Chaz's kiosk. Then, she pulls her hair off her face and wraps it around her fist. "Did you see?" she asks without looking back at Jack. It is obvious to both him and Sophie that he did. She looks at her phone and says, "My friend? Is that..." She says it in a soft voice, waiting until people are walking past before continuing. "... the brave new world is coming." With this last line, she turns and starts running again. When they catch up to her, she points to both of them as she runs by. Jack gets hit on the shoulder. A lady yells out, "Violent buns!" Jack turns back and sees the man with bad breath who had yelled at them earlier. The crowd stares at them. Everyone notices that the woman is holding two chocolate bars. They know what this means.
+New Copenhagen." Before Jack can say anything else, the Chaz says, "And that concludes 
+our presentation." Dr. Silvani leans over to Jack and Sophie and says, "I believe our 
+first order of business will be finding those Spandrels that haven't hit yet. And we 
+need to start acting fast. There are already reports that they've grown exponentially, 
+but no one knows for sure why or how this is happening. They have been changing in frequency 
+and speed, so far, but every time I turn around there's another storm headed towards us. 
+Our job now is to survive until the end and hopefully survive long enough to let others 
+figure out what they're doing." She says it quietly and makes eye contact with each person 
+in the room. After everyone nods their head back, she continues on. "We'll also have to 
+find a way to protect ourselves from these storms, because we don't know if the technology 
+I showed you is even possible to use." One by one they turn to leave. All of them, except 
+for Jules and Maya, look at Jack. It is clear they have all heard the Chaz say that the 
+S. O. G. was not responsible for any of these reports. Now, they are worried about 
+something other than a meteor or giant dust cloud.
+Jack walks down to street level and looks around for Sophie. He finds her somewhere down 
+the block. As soon as he sees her, he runs down the street and tries to scoop her up. 
+Instead, she grabs hold of his hand, pulling him back. "You'll never get me," she says. 
+Jack pulls away. She reaches inside, takes out a keychain that reads: 
+WELCOME TO THE FRONT LINE. Her eyes are very wide as they lock onto the side of 
+Chaz's kiosk. Then, she pulls her hair off her face and wraps it around her fist. 
+"Did you see?" she asks without looking back at Jack. It is obvious to both him and Sophie 
+that he did. She looks at her phone and says, "My friend? Is that..." She says it in a 
+soft voice, waiting until people are walking past before continuing. "... the brave 
+new world is coming." With this last line, she turns and starts running again. When they 
+catch up to her, she points to both of them as she runs by. Jack gets hit on the shoulder. 
+A lady yells out, "Violent buns!" Jack turns back and sees the man with bad breath who had 
+yelled at them earlier. The crowd stares at them. Everyone notices that the woman is 
+holding two chocolate bars. They know what this means.
 Jack looks over to Chaz. His mouth drops open.
-"The thing has already arrived?" Dr. Silvani says, picking up on his expression. Jack shakes his head and squints at her. She is talking about the mysterious plague they saw or heard about while investigating incidents reported by their citizens. It seems like something big is happening. Maybe we're dealing with some kind of space-based disaster. No one here is talking. Except for Jules and Maya and maybe Kiki. Perhaps, there is more going on than anyone realizes at the moment. "Jack," says Dr. Silvani in a low voice, "I think it would be best if you and your friends stayed behind." He nods. Jack tries to protest as Dr. Silvani heads down the street toward Skyport. Jack shakes his head then looks towards Jules, Maya and Kiki. He approaches the group and thinks of something to say so he can join the conversation. "I heard Chaz say that Spandrels are getting bigger. Are these things really moving faster?" Jules turns and says, "That's what this whole mess is all about."
-Kiki stands up. She pats her pocket. It is holding a single chocolate bar. Then, she looks at Jack and says, "We were just talking about that." It seems like every time someone mentions the Spandrels, they get it wrong. But here is where Jules and Maya turn around and point back down the block just in time to hear Kiki say something about the Skyport.
-"It's true!" shouts Kiki and takes off running towards it. Her legs seem to make no sound against the concrete, but there is definitely an explosion of movement. Jack notices Kiki's Moto Racer apparel. Moto Racer's usually wear wind resistant yellow or black outfits. Jules and Maya are wearing matching retro style jackets with hoods on top. Goggles adorn their faces accompanied by filtration masks. Everywhere the group goes people look at them differently. Whispering about. When Kiki reaches the kiosk, she grabs a small tray and hands over her chocolate bars. Jack watches as everyone applauds and Kiki runs back to them. Without saying anything, she begins handing out mints and cookies. She is clearly not looking at any of them anymore and keeps glancing up at the sky. This time when the chatter starts, it comes from both sides of their conversation. Some event is happening on the other side of Skyport. As soon as Kiki finishes handing cookies over, she jumps onto her Moto Bike and looks back at the group. Waiting for the gang to join before she drives away. Everyone at the outside table is silent for a moment and Jack looks down the street wondering if he should try to tag along. There is another soft murmur from all around the room. Especially loud is Kiki's voice: "You all want to come?" All of this groups transportation feature sponsored vinyl. Julie was sponsored by NanoTrasen. With no response, Kiki turns her head towards Dr. Silvani and says, "I'm gonna go out and find more Spandrels."
-Jack nods at the two women as they load up. Both of them seem nervous, but neither speaks. Someone groans in the group. It's only then that Kiki smiles and Jack follows. There is clearly something about those three that cracks Jack up. Kiki being one of the leaders of the project, looks more excited about the Spandrel search than the rest of the group. Jack looks to Kiki, "I'd like to join if I may?" Surely, there will be time for questions later. Kiki responds with a cheeky smile and waves him over. "Get on back." Jack hops on and Kiki starts riding away from Skyport. Chaz closes his laptop and lays it on the countertop. A thought immediately crosses his mind. He is sure that the S. O. G. must have been in touch with these people before now. Chaz approachs Jules and Maya. "Maybe we take the security pods? Perhaps, we can check in and see what happened to your friends." Chaz, Jules and Maya follow Jack and Kiki.
-Kiki shouts back to Jack, "There are some things to do first before we start looking for Spandrels." Jack mumbles something still trying to fasten the helmet Kiki had slapped on his head as he sat.
-They stop at a crossing. Kiki gestures to Jules and the gang to get behind her. Jules and Maya look at Jack. Chaz messes with his security pod and enters some commands. Kiki pointing at her headset, "Something most of us can agree upon," after a few moments, people stop moving on the crossing and she continues, "Freedom Plaza has been one of the hardest hit zones. So much so that it remains off limits. So, we need to get inside and get everything squared away." Which in turn would get them access to the areas near and around the central Millennium Tower. Even though no one knows how the Spandrels got into town, there is one thing everyone agrees on: Don't go into the city until this mess has been sorted out. At least, that is what the rest of the group says.
-Jack turns and sees Chaz watching him and Kiki. "It's okay. We're just going to cross over here." There is a slight smile on Chaz's face. It seems he isn't as worried about Kiki and her gang being able to find Spandrels now. He has bigger concerns. Like if Kiki will be there in time for the party he and Jules had envisioned. Chaz shares his stream with the fivesome. He has already tuned in to the news coming from Space Station Omega's channel. All eight streams are showing footage of an explosion centered at Freedom Plaza as well as video of more robot carnage. As they approach, they hear robots running through the streets yelling in droves of chaos. Kiki motions for the group to try to cross where Chaz had marked. The security pods go in front pushing their way through the robot nonsense. Both Kiki and Jack struggle to move and keep a hold of their helmets, but in a rush, they quickly get across.
-"We can get in the station at Freedom Plaza. Then, we'll figure out what's happening," suggests Kiki. Right when they reach the area around the main security door of the station at Freedom Plaza, Kiki suddenly spins her bike around and points them towards the sky. What she is showing them is something truly alien but definitely not impossible: A dark mass of intergalactic debris occupying the space above and below the planet.
-"What do you think?" asks Kiki as they enter. She is grinning again. "The Spandrels have arrived." With no further explanation, the fivesome heads in a straight line inside the station at Freedom Plaza. As Jules and Maya lead the way, they see two things over their shoulder. One is a big black mech scrambling along and another is an even bigger shadow between Kiki's bike and the security pods. Kiki turns back towards them. Suddenly, there is a flash of light. It seems like only seconds later the Shadowlings begin smashing into each other. Chaz is hit by a blur. His security pod explodes and he lands hard on his left hip and leg. He rolls onto his side and as he does, Jules helps him stand up and dusts off a nearby table.
-"I'm hurt." Chaz states going into shock. And then, he is overcome by panic as everyone is engulfed in the violent explosion of fighting creatures. Kiki has gone silent, and she takes off her helmet. Her eyes almost sparkle as she stares right into his. For a moment they both stare at each other. This looks like a fight to Jules' new girlfriend and friend. But, it is clearly a battle for survival and the real winner will be whoever can figure out how to put Kiki's group into the deeper shadows of an anti-gravity void created by the exploding security pods.
-Jack and Kiki take off running. They are soon surrounded by shadowy figures with weapons ready. All around them, robots are being smashed together or crushed underfoot with dozens of feet. The sight is not pretty and never ending. Everyone wants in and Kiki is shouting a bunch of instructions. Several times she shouts to Jack and even within the jumbled chaos, people are finding ways to get in front of her. At one point there is more than a dozen different groups of humans trying to get through. Each time Kiki manages to stay ahead. For some reason this makes Jules and Maya happy, but it also causes worry for the rest. In the middle of all of this destruction, one thing becomes clear: There is no way anyone is going to escape from what is happening on Skyport. If they want to survive for long, they need to find Spandrels.
-Kiki and Jack come across two boys who had been hiding in the corner of an office. It is obvious that these kids were just as scared of whatever was happening around them. So, Kiki asks them if they know where a Repository library might be located and they tell her that there is a place down the street a little farther. She then tells them they have to go and their lives depend on it. This sets up quite the chase as the three try to make their way out through the streets of Skyport to Spacetown's area of operations. As they run, Kiki keeps yelling instructions while keeping pace. Like last time, Chaz pulls ahead of them and catches up with Kiki who tells him to jump off his bike and get on Jules' scooter. He ignores her request. "Chaz, I'm hurt."
-"Yeah, you're right," he says as they head through the rush of battle. A few moments later Chaz sees something that causes his stomach to turn. Three strange-looking creatures run past. Then, the sounds of combat are replaced by screams. Right after the next explosion, Kiki is hit from behind with a heavy piece of metal. Her body goes limp and she falls to the ground. The other group heads over to help her.
+"The thing has already arrived?" Dr. Silvani says, picking up on his expression. Jack 
+shakes his head and squints at her. She is talking about the mysterious plague they saw 
+or heard about while investigating incidents reported by their citizens. It seems like 
+something big is happening. Maybe we're dealing with some kind of space-based disaster. 
+No one here is talking. Except for Jules and Maya and maybe Kiki. Perhaps, there is more 
+going on than anyone realizes at the moment. "Jack," says Dr. Silvani in a low voice, 
+"I think it would be best if you and your friends stayed behind." He nods. Jack tries to 
+protest as Dr. Silvani heads down the street toward Skyport. Jack shakes his head then 
+looks towards Jules, Maya and Kiki. He approaches the group and thinks of something 
+to say so he can join the conversation. "I heard Chaz say that Spandrels are 
+getting bigger. Are these things really moving faster?" Jules turns and says, 
+"That's what this whole mess is all about."
+Kiki stands up. She pats her pocket. It is holding a single chocolate bar. 
+Then, she looks at Jack and says, "We were just talking about that." It seems like 
+every time someone mentions the Spandrels, they get it wrong. But here is where Jules 
+and Maya turn around and point back down the block just in time to hear Kiki say 
+something about the Skyport.
+"It's true!" shouts Kiki and takes off running towards it. Her legs seem to make no sound 
+against the concrete, but there is definitely an explosion of movement. Jack notices 
+Kiki's Moto Racer apparel. Moto Racer's usually wear wind resistant yellow or black outfits. 
+Jules and Maya are wearing matching retro style jackets with hoods on top. Goggles adorn 
+their faces accompanied by filtration masks. Everywhere the group goes people look at them 
+differently. Whispering about. When Kiki reaches the kiosk, she grabs a small tray and hands 
+over her chocolate bars. Jack watches as everyone applauds and Kiki runs back to them. 
+Without saying anything, she begins handing out mints and cookies. She is clearly not 
+looking at any of them anymore and keeps glancing up at the sky. This time when the 
+chatter starts, it comes from both sides of their conversation. Some event is happening 
+on the other side of Skyport. As soon as Kiki finishes handing cookies over, she jumps onto 
+her Moto Bike and looks back at the group. Waiting for the gang to join before she 
+drives away. Everyone at the outside table is silent for a moment and Jack looks down the 
+street wondering if he should try to tag along. There is another soft murmur from all around 
+the room. Especially loud is Kiki's voice: "You all want to come?" All of this groups 
+transportation feature sponsored vinyl. Julie was sponsored by NanoTrasen. With no response, 
+Kiki turns her head towards Dr. Silvani and says, "I'm gonna go out and find more Spandrels."
+Jack nods at the two women as they load up. Both of them seem nervous, but neither speaks. 
+Someone groans in the group. It's only then that Kiki smiles and Jack follows. There is 
+clearly something about those three that cracks Jack up. Kiki being one of the leaders of 
+the project, looks more excited about the Spandrel search than the rest of the group. 
+Jack looks to Kiki, "I'd like to join if I may?" Surely, there will be time for 
+questions later. Kiki responds with a cheeky smile and waves him over. "Get on back." 
+Jack hops on and Kiki starts riding away from Skyport. Chaz closes his laptop and lays 
+it on the countertop. A thought immediately crosses his mind. He is sure that the 
+S. O. G. must have been in touch with these people before now. Chaz approachs 
+Jules and Maya. "Maybe we take the security pods? Perhaps, we can check in and see what 
+happened to your friends." Chaz, Jules and Maya follow Jack and Kiki.
+Kiki shouts back to Jack, "There are some things to do first before we start 
+looking for Spandrels." Jack mumbles something still trying to fasten the helmet Kiki had 
+slapped on his head as he sat.
+They stop at a crossing. Kiki gestures to Jules and the gang to get behind her. 
+Jules and Maya look at Jack. Chaz messes with his security pod and enters some commands. 
+Kiki pointing at her headset, "Something most of us can agree upon," after a few moments, 
+people stop moving on the crossing and she continues, "Freedom Plaza has been one of the 
+hardest hit zones. So much so that it remains off limits. So, we need to get inside and 
+get everything squared away." Which in turn would get them access to the areas near and 
+around the central Millennium Tower. Even though no one knows how the Spandrels got 
+into town, there is one thing everyone agrees on: Don't go into the city until this mess 
+has been sorted out. At least, that is what the rest of the group says.
+Jack turns and sees Chaz watching him and Kiki. "It's okay. We're just going to cross 
+over here." There is a slight smile on Chaz's face. It seems he isn't as worried about 
+Kiki and her gang being able to find Spandrels now. He has bigger concerns. Like if Kiki 
+will be there in time for the party he and Jules had envisioned. Chaz shares his stream 
+with the fivesome. He has already tuned in to the news coming from 
+Space Station Omega's channel. All eight streams are showing footage of an explosion 
+centered at Freedom Plaza as well as video of more robot carnage. As they approach, 
+they hear robots running through the streets yelling in droves of chaos. Kiki motions for 
+the group to try to cross where Chaz had marked. The security pods go in front pushing 
+their way through the robot nonsense. Both Kiki and Jack struggle to move and keep a hold 
+of their helmets, but in a rush, they quickly get across.
+"We can get in the station at Freedom Plaza. Then, we'll figure out what's happening," 
+suggests Kiki. Right when they reach the area around the main security door of the 
+station at Freedom Plaza, Kiki suddenly spins her bike around and points them towards 
+the sky. What she is showing them is something truly alien but definitely not impossible: 
+A dark mass of intergalactic debris occupying the space above and below the planet.
+"What do you think?" asks Kiki as they enter. She is grinning again. "The Spandrels 
+have arrived." With no further explanation, the fivesome heads in a straight line inside 
+the station at Freedom Plaza. As Jules and Maya lead the way, they see two things over 
+their shoulder. One is a big black mech scrambling along and another is an even bigger 
+shadow between Kiki's bike and the security pods. Kiki turns back towards them. Suddenly, 
+there is a flash of light. It seems like only seconds later the Shadowlings begin smashing 
+into each other. Chaz is hit by a blur. His security pod explodes and he lands hard on his 
+left hip and leg. He rolls onto his side and as he does, Jules helps him stand up and dusts 
+off a nearby table.
+"I'm hurt." Chaz states going into shock. And then, he is overcome by panic as everyone is 
+engulfed in the violent explosion of fighting creatures. Kiki has gone silent, and she 
+takes off her helmet. Her eyes almost sparkle as she stares right into his. For a moment 
+they both stare at each other. This looks like a fight to Jules' new girlfriend and friend. 
+But, it is clearly a battle for survival and the real winner will be whoever can figure out 
+how to put Kiki's group into the deeper shadows of an anti-gravity void created by the 
+exploding security pods.
+Jack and Kiki take off running. They are soon surrounded by shadowy figures with 
+weapons ready. All around them, robots are being smashed together or crushed underfoot with 
+dozens of feet. The sight is not pretty and never ending. Everyone wants in and Kiki 
+is shouting a bunch of instructions. Several times she shouts to Jack and even within the 
+jumbled chaos, people are finding ways to get in front of her. At one point there is more 
+than a dozen different groups of humans trying to get through. Each time Kiki manages to 
+stay ahead. For some reason this makes Jules and Maya happy, but it also causes worry for 
+the rest. In the middle of all of this destruction, one thing becomes clear: There is 
+no way anyone is going to escape from what is happening on Skyport. If they want to survive 
+for long, they need to find Spandrels.
+Kiki and Jack come across two boys who had been hiding in the corner of an office. It is 
+obvious that these kids were just as scared of whatever was happening around them. So, Kiki 
+asks them if they know where a Repository library might be located and they tell her that 
+there is a place down the street a little farther. She then tells them they have to go and 
+their lives depend on it. This sets up quite the chase as the three try to make their 
+way out through the streets of Skyport to Spacetown's area of operations. As they run, 
+Kiki keeps yelling instructions while keeping pace. Like last time, Chaz pulls ahead of 
+them and catches up with Kiki who tells him to jump off his bike and get on Jules' scooter. 
+He ignores her request. "Chaz, I'm hurt."
+"Yeah, you're right," he says as they head through the rush of battle. A few moments later 
+Chaz sees something that causes his stomach to turn. Three strange-looking creatures run 
+past. Then, the sounds of combat are replaced by screams. Right after the next explosion, 
+Kiki is hit from behind with a heavy piece of metal. Her body goes limp and she falls to 
+the ground. The other group heads over to help her.
 
 Yet to be discussed:
 Cloud Platform & Infra
@@ -178,7 +304,8 @@ Syntax highlighted code block
 [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
 [documentation](https://help.github.com/categories/github-pages-basics/)
 [contact support](https://github.com/contact) and we’ll help you sort it out.
-[repository settings](https://github.com/communityus/communityus.github.io/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
+[repository settings](https://github.com/communityus/communityus.github.io/settings). 
+The name of this theme is saved in the Jekyll `_config.yml` configuration file.
 
 - Bulleted
 - List
