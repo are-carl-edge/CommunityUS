@@ -4,6 +4,12 @@ SW:Echad's Framework Guard the ID, so O'R Pass is updated OPEN
  <img width="1776" height="1296" alt="image" src="https://github.com/user-attachments/assets/73557b50-561e-4836-b3b3-094edf05bdc3" />
 
  # yt-dlp PowerShell wrapper for Twitch clips
+ Heroes of Jin Yong: Project Spark Update
+
+Ancient Greek panoplía, combining pan- ("all") and hopla ("arms" or "armor") an impressive, wide-ranging array or collection of things, or historically, a complete suit of armor
+ https://www.twitch.tv/oneusorg/clip/BillowingKindCarabeefDuDudu-HvWt0p98ydfljRmN
+ https://github.com/are-carl-edge/Self-Driving-Car-Simulation-using-Genetic-Algorithm-in-Unity-3D/blob/master/README.md
+ ```
  param(
      ]$ClipUrls,          # array of clip URLs or IDs
      $OutputFolder = "$PSScriptRoot\Clips"
@@ -23,3 +29,4 @@ SW:Echad's Framework Guard the ID, so O'R Pass is updated OPEN
      Write-Host "Downloading $url ..."
      Invoke-Expression $ytDlpCmd
  }
+```
