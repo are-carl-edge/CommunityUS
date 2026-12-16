@@ -15,4 +15,6 @@ This is a look for a TRAIN it has glass or most likely plexiglass so as to show 
 Chi: https://www.twitch.tv/oneusorg/clip/ImpossibleAnimatedWebDogFace-CdP9jZVVITN4ro4A
 <img width="116" height="120" alt="image" src="https://github.com/user-attachments/assets/17f5a2f3-c4ee-44f2-ab8c-3764992bd698" />
 This is a look for a TRAIN it has glass or most likely plexiglass so as to show off the PID's and it is Freight Train so it moves slow and stead, even ... High Fantasy yet Hard Science: TRAPPIST Solar System, PlanET 5, 6 have TRAINs setup ... the FIRST of these is inspired by China high speed train, only Japan upgrade beats it, but most likely having benefited from China, so GOOD JOB TEAM. OneEarth. Let's do a slightly haunted feel with candles in the window for our train.
-Li:on
+Li:on: FEMALE FORM:LI
+TEE(n) wakes inside Li (female form) Yong’s (Fictional and from Hong Kong played by a piano player named after [] a Tile person that is known from a `song` unsong about Ground Control: Xianghu; must dust) `crop whip` a `little` ✈🏵🌰👅 collect the 14 novels and become champion to return home
+All 14 Jin Yong novels mixed into one map; famous characters recruitable: our books still honor the original works but have Joke titles.
