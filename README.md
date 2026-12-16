@@ -1,7 +1,9 @@
 NE:
 Heroes of Jin Yong (Jin Yong Qun Xia Chuan) is a classic 1996 role-playing game developed by Heluo Studio and published by Soft-World International, featuring characters and settings from Jin Yong's renowned wuxia novels.
 <img width="713" height="392" alt="image" src="https://github.com/user-attachments/assets/a2fd28e6-553b-4fec-8205-df8d3777238f" />
-SW:Echad's Framework Guard the ID, so O'R Pass is updated OPEN
+SW:Echad's Framework Guard the ID, so O'R Pass is updated OPEN:
+TEE(n) wakes inside Li (female form) Yong’s (Fictional and from Hong Kong played by a piano player named after [] a Tile person that is known from a `song` unsong about Ground Control: Xianghu; must dust) `crop whip` a `little` ✈🏵🌰👅 collect the 14 novels and become champion to return home
+All 14 Jin Yong novels mixed into one map; famous characters recruitable: our books still honor the original works but have Joke titles.
  <img width="1776" height="1296" alt="image" src="https://github.com/user-attachments/assets/73557b50-561e-4836-b3b3-094edf05bdc3" />
 
  # yt-dlp PowerShell wrapper for Twitch clips
