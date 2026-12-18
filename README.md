@@ -12,6 +12,50 @@ All 14 Jin Yong novels mixed into one map; famous characters recruitable: our bo
 Ancient Greek panoplía, combining pan- ("all") and hopla ("arms" or "armor") an impressive, wide-ranging array or collection of things, or historically, a complete suit of armor
  https://www.twitch.tv/oneusorg/clip/BillowingKindCarabeefDuDudu-HvWt0p98ydfljRmN
  https://github.com/are-carl-edge/Self-Driving-Car-Simulation-using-Genetic-Algorithm-in-Unity-3D/blob/master/README.md
+
+`PDF` `EPUD`
+ Instead of DRM there is permission: 
+
+Chat
+6:28
+
+
+
+
+Turbo badgebaasgpus: https://www.instagram.com/p/DfbQQL5xM3c/
+6:30
+
+Broadcaster badgeoneusorg: pr ov e
+6:31
+
+Broadcaster badgeoneusorg: https://www.twitch.tv/oneusorg/clip/TameEnergeticAppleHassaanChop-O87--wwgJQEh6_Qe
+6:31
+
+Broadcaster badgeoneusorg: U2
+6:32
+
+Broadcaster badgeoneusorg: 🩰👹🔂🧮🧷👗[Alpha](💉🧵)🦅🎈[] 🎯 d:art `ant` compile: REAL TIME 🅿🎨📟🗞📢📡🐜📶🗯⚓🔱💢 5:3[]B:o
+6:33
+
+Broadcaster badgeoneusorg: https://www.twitch.tv/oneusorg/clip/TameEnergeticAppleHassaanChop-O87--wwgJQEh6_Qe
+6:34
+
+Broadcaster badgeoneusorg: 😱
+6:34
+
+
+
+
+Turbo badgebaasgpus: 👩‍🦰
+6:34
+
+Broadcaster badgeoneusorg: https://www.twitch.tv/oneusorg/clip/TameEnergeticAppleHassaanChop-O87--wwgJQEh6_Qe
+6:36
+
+Broadcaster badgeoneusorg: https://www.twitch.tv/oneusorg/clip/NiceFamousDunlinBudBlast-pSvTPgk8uK6jIkEU
+6:40
+
+Broadcaster badgeoneusorg: UK are you okay? https://youtube.com/shorts/4QqjW_-VllQ
  ```
  param(
      ]$ClipUrls,          # array of clip URLs or IDs
